@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+venv/
+env/
+ENV/
+.venv/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Pytest
+.pytest_cache/
+
+# Virtual environments
+venv/
+.build/
+
+# VS Code
+.vscode/
+
+# Render CLI artifacts
+render-cli-bin/
+render.zip
+
+# OS files
+.DS_Store
+Thumbs.db
